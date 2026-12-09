@@ -6189,6 +6189,15 @@ device_parsers:
     brand_replacement: 'Generic_Inettv'
     model_replacement: '$1'
 
+  #########
+  # Telly
+  # @ref: https://www.telly.com/
+  #########
+  - regex: 'TellyTV (TY\d+_\d+) TV SMART-TV'
+    device_replacement: 'Telly $1'
+    brand_replacement: 'Telly'
+    model_replacement: '$1'
+
   ##########
   # Generic Tablet
   ##########

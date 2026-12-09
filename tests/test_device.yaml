@@ -80643,3 +80643,8 @@ test_cases:
     family: 'Spider'
     brand: 'Spider'
     model: 'Desktop'
+
+  - user_agent_string: 'Mozilla/5.0 (TellyTV TY55_1 TV SMART-TV/Tesla-1.10.9-25181; Linux; Android 11) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/127.0.6533.120 Safari/537.36 AndroidTV/11 OMI/4.25.1.92.StableAVB_Telly.90 CTVIHCS'
+    family: 'Telly TY55_1'
+    brand: 'Telly'
+    model: 'TY55_1'
