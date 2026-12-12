@@ -8272,6 +8272,18 @@ test_cases:
     minor: 
     patch: 
 
+  - user_agent_string: 'Mozilla/5.0 (Linux; Android 9; SM-N9500 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36 musical_ly_2024604030 AppName/musical_ly ByteLocale/tr-TR'
+    family: 'TikTok'
+    major: 
+    minor: 
+    patch: 
+
+  - user_agent_string: 'Mozilla/5.0 (Linux; Android 9; CPH2015 Build/PPR1.180610.011; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.179 Mobile Safari/537.36 musical_ly_2024707030 AppName/musical_ly ByteLocale/ru-RU'
+    family: 'TikTok'
+    major: 
+    minor: 
+    patch: 
+
   - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari/604.1 KAKAOTALK/11.3.1 (INAPP)'
     family: 'KakaoTalk'
     major: '11'
