@@ -209,6 +209,9 @@ user_agent_parsers:
   # Pinterest
   - regex: '\[(Pinterest)/[^\]]{1,50}\]'
   - regex: '(Pinterest)(?: for Android(?: Tablet|)|)/(\d+)(?:\.(\d+)|)(?:\.(\d+)|)'
+  # YouTube iOS in-app browser (bare token, no version)
+  - regex: 'Mozilla.{1,200}Mobile/\w{1,10} (YouTube)$'
+    family_replacement: 'YouTube'
   # Instagram app
   # iOS Instagram embeds the token inside a full WebKit UA:
   #   Mozilla/5.0 (iPhone; ...) Mobile/... Instagram VERSION (...)
