@@ -128,6 +128,9 @@ user_agent_parsers:
   - regex: 'YahooMailProxy; https://help\.yahoo\.com/kb/yahoo-mail-proxy-SLN28749\.html'
     family_replacement: 'YahooMailProxy'
 
+  # Everytime app
+  - regex: '\((everytimeApp); [A-Za-z]{1,10}/(\d+)\.(\d+)\.(\d+)'
+    family_replacement: 'Everytime'
   # Twitter
   - regex: '(Twitterbot)/(\d+)\.(\d+)'
     family_replacement: 'Twitterbot'
