@@ -216,6 +216,9 @@ user_agent_parsers:
   #   Instagram VERSION Android (...)
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Instagram).(\d+)\.(\d+)\.(\d+)'
   - regex: '(Instagram) (\d+)\.(\d+)\.(\d+)'
+  # Threads app (internal codename Barcelona)
+  - regex: 'Mozilla.{1,200}Mobile.{1,100}(Barcelona) (\d+)\.(\d+)\.(\d+)'
+    family_replacement: 'Threads'
   # Flipboard app
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Flipboard).(\d+)\.(\d+)\.(\d+)'
   # Flipboard-briefing app
