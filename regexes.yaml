@@ -245,6 +245,10 @@ user_agent_parsers:
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Phantom\/ios|Phantom\/android).(\d+)\.(\d+)\.(\d+)'
     family_replacement: 'Phantom'
 
+  # LinkedIn app
+  - regex: '(\[LinkedInApp\])/(\d+)\.(\d+)\.(\d+)'
+    family_replacement: 'LinkedIn'
+
   # aspiegel.com spider (owned by Huawei, later called PetalBot)
   - regex: 'Mozilla.{1,100}Mobile.{1,100}(AspiegelBot|PetalBot)'
     family_replacement: 'Spider'
