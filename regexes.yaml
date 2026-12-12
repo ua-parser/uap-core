@@ -220,6 +220,9 @@ user_agent_parsers:
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Flipboard).(\d+)\.(\d+)\.(\d+)'
   # Flipboard-briefing app
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Flipboard-Briefing).(\d+)\.(\d+)\.(\d+)'
+  # Wanted app
+  - regex: 'Mozilla.{1,200}Mobile/\w{1,10} (WANTED)/(\d+)\.(\d+)\.(\d+)'
+    family_replacement: 'Wanted'
   # Onefootball app
   - regex: 'Mozilla.{1,200}Mobile.{1,100}(Onefootball)\/Android.(\d+)\.(\d+)\.(\d+)'
   # Snapchat
