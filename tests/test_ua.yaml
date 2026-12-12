@@ -8598,6 +8598,12 @@ test_cases:
     patch: '0'
     patch_minor: '25'
 
+  - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 (everytimeApp; iOS/8.3.22 (iOS/27.2; iPhone))'
+    family: 'Everytime'
+    major: '8'
+    minor: '3'
+    patch: '22'
+
   - user_agent_string: 'Mozilla/5.0 (iPad; U; CPU OS 4_3_5 like Mac OS X; en-us) AppleWebKit/533.17.9 (KHTML, like Gecko) Mobile/8L1 Twitter for iPad'
     family: 'Twitter'
     major:
