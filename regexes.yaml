@@ -463,6 +463,10 @@ user_agent_parsers:
   - regex: '(SamsungBrowser)/(\d+)\.(\d+)'
     family_replacement: 'Samsung Internet'
 
+  # Jeeves Browser, should go before Safari, Chrome Mobile and Chrome
+  - regex: '(JeevesBrowser)/(\d+)(?:\.(\d+)|)(?:\.(\d+)|)'
+    family_replacement: 'Jeeves Browser'
+
   # Seznam.cz browser (based on WebKit)
   - regex: '(SznProhlizec)/(\d+)\.(\d+)(?:\.(\d+)|)'
     family_replacement: 'Seznam prohlížeč'
