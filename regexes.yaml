@@ -1256,7 +1256,7 @@ user_agent_parsers:
   - regex: '(Firefox)/(\d+)\.(\d+)(pre|[ab]\d+[a-z]*|)'
 
 
-  - regex: '([MS]?IE) (\d+)\.(\d+)'
+  - regex: '((?:MS)?IE) (\d+)\.(\d+)'
     family_replacement: 'IE'
 
   - regex: '(python-requests)/(\d+)\.(\d+)'
