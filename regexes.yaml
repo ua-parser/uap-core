@@ -6006,7 +6006,7 @@ device_parsers:
     device_replacement: '$1'
     brand_replacement: 'Motorola'
     model_replacement: '$1'
-  - regex: '; {0,2}(moto)(.{0,50})(?: Build|\) AppleWebKit)'
+  - regex: '; {0,2}(moto(?:rola)?)(.{0,50}?)(?: Build|\) AppleWebKit)'
     device_replacement: 'Motorola$2'
     brand_replacement: 'Motorola'
     model_replacement: '$2'

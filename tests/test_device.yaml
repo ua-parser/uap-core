@@ -80629,6 +80629,21 @@ test_cases:
     brand: 'Motorola'
     model: 'e6 (XT2005DL)'
 
+  - user_agent_string: 'com.abc.mobile.production/5.7.17/Mozilla/5.0 (Linux; Android 9; moto e6 (XT2005DL) Build/PPBS29.73-81; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/100.0.4896.79 Mobile Safari/537.36'
+    family: 'Motorola e6 (XT2005DL)'
+    brand: 'Motorola'
+    model: 'e6 (XT2005DL)'
+
+  - user_agent_string: 'Mozilla/5.0 (Linux; Android 15; motorola edge 99 fusion Build/V1TES35.21-40-2; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.63 Mobile Safari/537.36'
+    family: 'Motorola edge 99 fusion'
+    brand: 'Motorola'
+    model: 'edge 99 fusion'
+
+  - user_agent_string: 'Mozilla/5.0 (Linux; Android 15; motorola edge 99 fusion Build/V1TES35.21-40-2-10-3-1-7-4; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/138.0.7204.63 Mobile Safari/537.36'
+    family: 'Motorola edge 99 fusion'
+    brand: 'Motorola'
+    model: 'edge 99 fusion'
+
   - user_agent_string: 'ABC/4.3.392 version 6.2.15, build 392 (moto g stylus; motorola moto g stylus; Android 11) AppleWebKit'
     family: 'motorola moto g stylus'
     brand: 'Motorola'
