@@ -196,12 +196,14 @@ test_cases:
     major: '6'
     minor: '12'
     patch: '3'
+    patch_minor: '32'
 
   - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 SP-engine/3.35.0 main/1.0 baiduboxapp/15.8.0.10 (Baidu; P2 18.5) NABar/1.0 themeUA=Theme/default'
     family: 'Baidu Explorer'
     major: '15'
     minor: '8'
     patch: '0'
+    patch_minor: '10'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 5.1) AppleWebKit/535.11 (KHTML, like Gecko) Chrome/17.0.963.15 Safari/535.11 QQBrowser/6.13.13719.201'
     family: 'QQ Browser'
@@ -324,6 +326,7 @@ test_cases:
     major: '11'
     minor: '1'
     patch: '0'
+    patch_minor: '1'
 
   - user_agent_string: 'Mozilla/5.0 (Linux; Android 7.1.2; vivo X9Plus Build/N2G47H) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/38.0.2125.102 Mobile Safari/537.36 VivoBrowser/5.2.21'
     family: 'VivoBrowser'
@@ -336,12 +339,14 @@ test_cases:
     major: '2'
     minor: '10'
     patch: '1'
+    patch_minor: '2'
 
   - user_agent_string: 'Mozilla/5.0 (Windows; U; Windows NT 5.2; en-US) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.7499.34 Safari/537.36 HIBrowser/v2.25.7.1'
     family: 'HiBrowser'
     major: '2'
     minor: '25'
     patch: '7'
+    patch_minor: '1'
 
   - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko)  Mobile/15E148 Weibo (iPhone17,1__weibo__15.4.1__iphone__os18.5)'
     family: 'Weibo'
@@ -8268,9 +8273,9 @@ test_cases:
 
   - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5_1 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 BytedanceWebview/d8a21c6 trill_34.9.0 JsSdk/2.0 NetType/4G Channel/App Store ByteLocale/en Region/MY FalconTag/31CFA6E0-CAE5-4ECF-A13A-ADFCAFC2428F'
     family: 'TikTok'
-    major: 
-    minor: 
-    patch: 
+    major:
+    minor:
+    patch:
 
   - user_agent_string: 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148 Safari/604.1 KAKAOTALK/11.3.1 (INAPP)'
     family: 'KakaoTalk'
@@ -8500,7 +8505,7 @@ test_cases:
     major: '1'
     minor: '4'
     patch: '12'
-  
+
   - user_agent_string: 'aws-sdk-go-v2/1.24.1 os/linux lang/go#1.20.4 md/GOOS#linux md/GOARCH#arm64 api/sts#1.26.7'
     family: 'aws-sdk-go-v2'
     major: '1'
@@ -9388,24 +9393,28 @@ test_cases:
     major: '35'
     minor: '2'
     patch: '0'
+    patch_minor: '3'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Avira/131.0.0.0'
     family: 'Avira'
     major: '131'
     minor: '0'
     patch: '0'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 CCleaner/131.0.0.0'
     family: 'CCleaner'
     major: '131'
     minor: '0'
     patch: '0'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36 Norton/131.0.0.0'
     family: 'Norton'
     major: '131'
     minor: '0'
     patch: '0'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Windows; U; Windows NT 5.2;. en-US) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/123.0.6312.80 Safari/537.36 Quark/7.8.0.750'
     family: 'Quark'
@@ -9478,6 +9487,7 @@ test_cases:
     major: '26'
     minor: '0'
     patch: '0'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.85 Safari/537.36 QIHU 360SEi18n'
     family: '360 Secure Browser'
@@ -9514,6 +9524,7 @@ test_cases:
     major: '123'
     minor: '0'
     patch: '6312'
+    patch_minor: '6'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36 Hola/1.233.355'
     family: 'Hola Browser'
@@ -9532,7 +9543,7 @@ test_cases:
     major:
     minor:
     patch:
-  
+
   - user_agent_string: 'Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/102.0.5005.200 Safari/537.36 Qaxbrowser'
     family: 'QAX Browser'
     major:
@@ -9556,6 +9567,7 @@ test_cases:
     major: '21'
     minor: '0'
     patch: '0'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.1.2 Safari/537.36 JiSu/118.0.1.2'
     family: 'JiSu Browser'
@@ -9574,42 +9586,49 @@ test_cases:
     major: '45'
     minor: '13'
     patch: '4'
+    patch_minor: '1'
 
   - user_agent_string: 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Safari/537.36 HeyTapBrowser/45.13.5.0.3beta Chrome/125.0.6422.72'
     family: 'HeyTap Browser'
     major: '45'
     minor: '13'
     patch: '5'
+    patch_minor: '0'
 
   - user_agent_string: 'Mozilla/5.0 (Linux; U; Android 15; en-gb; CPH2617 Build/AP3A.240617.008) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.6422.72 Mobile Safari/537.36 HeyTapBrowser/45.13.6.1'
     family: 'HeyTap Browser'
     major: '45'
     minor: '13'
     patch: '6'
+    patch_minor: '1'
 
   - user_agent_string: 'Mozilla/5.0 (Linux; Android 14; FNE-AN00 Build/HONORFNE-AN00;) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/97.0.4692.98 Mobile Safari/537.36 T7/13.38 SP-engine/2.76.0 languageType/0 bdh_dvt/0 bdh_de/1 bdh_ds/1 bdapp/1.0 (bdhonorbrowser; bdhonorbrowser) bdhonorbrowser/9.6.0.4 (P1 14) NABar/1.0'
     family: 'Honor Browser'
     major: '9'
     minor: '6'
     patch: '0'
+    patch_minor: '4'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/97.0.4692.98 Safari/537.36 T7/13.38 languageType/0 bdh_dvt/0 bdh_de/0 bdh_ds/0 bdhonorbrowser/9.6.0.4 (P1 16)'
     family: 'Honor Browser'
     major: '9'
     minor: '6'
     patch: '0'
+    patch_minor: '4'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.114 HonorBrowser/3.0.9.303 Safari/537.36'
     family: 'Honor Browser'
     major: '3'
     minor: '0'
     patch: '9'
+    patch_minor: '303'
 
   - user_agent_string: 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.114 HonorBrowser/3.1.3.303 Safari/537.36'
     family: 'Honor Browser'
     major: '3'
     minor: '1'
     patch: '3'
+    patch_minor: '303'
 
   - user_agent_string: 'Mozilla/5.0 (Linux; Android 15; REA-AN00) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/116.0.5845.114 HonorBrowser/1.0.0 Mobile Safari/537.36'
     family: 'Honor Browser'
@@ -9640,6 +9659,7 @@ test_cases:
     major: '111'
     minor: '5563'
     patch: '5'
+    patch_minor: '1'
 
   - user_agent_string: 'Mozilla/5.0 (Linux; NetCast; U) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.79 Safari/537.36 SmartTV/10.0 Colt/2.0'
     family: 'NetCast Smart TV'
