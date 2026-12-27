@@ -831,6 +831,9 @@ user_agent_parsers:
   - regex: 'Superhuman'
     family_replacement: 'Superhuman'
 
+  # ShruonBrowser
+  - regex: '(ShruonBrowser)/(\d+)\.(\d+)(?:\.(\d+)|)'
+
   # Vivaldi
   - regex: '(Vivaldi)/(\d+)(?:\.(\d+)|)(?:\.(\d+)|)'
 
